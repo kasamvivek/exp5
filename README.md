@@ -1,67 +1,139 @@
-# Experiment 4 - React Hooks: useContext, useReducer, useMemo
+# Experiment 5 – Full Stack React Application  
+### Name: Kasam Vivek Reddy  
+### UID: 23BAI70214  
 
-## 🚀 Live Demo
-[23BAI70214-4-kasamvivek-reddy.vercel.app](https://23bai70214-4-kasamvivek-reddy.vercel.app)
+---
 
 ## 📌 Overview
-This experiment is an extension of Experiment 3 (Multi-page React application using React Router).
 
-Experiment 4 enhances the application by implementing global state management and performance optimization using advanced React Hooks.
+This project is an extension of Experiment 4.
 
-## ✨ New Features Added in Experiment 4
-- ✅ `useContext` – Implemented Context API for global state management
-- ✅ `useReducer` – Structured state handling with multiple reducer actions
-- ✅ `useMemo` – Optimized performance for derived calculations
-- ✅ New Analytics Page added using React Router
-- ✅ Dynamic Skill Dashboard with real-time calculations
+In Experiment 5, Redux Toolkit is implemented for structured and scalable state management, replacing useReducer. A new Reports page is added to demonstrate advanced analytics using Redux, useMemo, and Context API while maintaining a consistent UI/UX.
+
+---
+
+## 🎯 Objective
+
+- Learn structured state management using Redux Toolkit
+- Replace useReducer with Redux
+- Maintain global state using Context API
+- Optimize derived calculations using useMemo
+- Extend a multi-page React application with proper routing
+- Maintain consistent UI design across pages
+
+---
+
+## 🚀 Features Implemented
+
+### ✅ Redux Toolkit Implementation
+- Configured Redux store using `configureStore`
+- Created slice using `createSlice`
+- Implemented reducers:
+  - addSkill
+  - removeSkill
+  - updateSkillLevel
+- Used `useSelector` to access state
+- Used `useDispatch` to update state
+- Redux state integrated across multiple components
+
+### ✅ Context API Usage
+- Global Theme Management (Light/Dark Mode)
+- Context Provider wraps entire application
+- Theme used in Navbar and all pages
+
+### ✅ useMemo Optimization
+Used useMemo for:
+- Total skills calculation
+- Strong skills count
+- Average skill calculation
+- Skill grading logic
+- Highest skill detection
+- Lowest skill detection
+
+### ✅ New Page Added (Experiment 5 Requirement)
+Reports Page includes:
+- Total Skills Summary
+- Overall Grade Calculation
+- Skill Distribution with Progress Bars
+- Highest Performing Skill
+- Area for Improvement
+- Dynamic UI based on Redux state
+
+### ✅ React Router Pages
+- Home
+- About
+- Services
+- Contact
+- Analytics
+- Reports (New Page – Experiment 5)
+
+---
+
+## 🛠️ Technologies Used
+
+- React
+- React Router
+- Redux Toolkit
+- Context API
+- useMemo
+- React Bootstrap
+- Vercel (Deployment)
+
+---
 
 ## 📁 Folder Structure
-src/
-├── components/
-│ ├── Navbar.jsx
-│ └── ThemeToggle.jsx
-├── context/
-│ └── AppContext.jsx
-├── reducer/
-│ └── appReducer.js
-├── pages/
-│ ├── Home.jsx
-│ ├── About.jsx
-│ ├── Contact.jsx
-│ ├── Services.jsx
-│ └── Analytics.jsx
-├── App.jsx
-├── App.css
-└── index.css
 
+```
+src/
+│
+├── components/
+│   ├── Navbar.jsx
+│   ├── ThemeToggle.jsx
+│
+├── context/
+│   └── AppContext.jsx
+│
+├── redux/
+│   ├── store.js
+│   └── slices/
+│       └── appSlice.js
+│
+├── pages/
+│   ├── Home.jsx
+│   ├── Analytics.jsx
+│   └── Reports.jsx
+│
+├── App.jsx
+└── index.js
+```
+
+---
+
+## 📊 Learning Outcomes
+
+- Understanding centralized state management with Redux Toolkit
+- Replacing local reducer logic with scalable architecture
+- Managing global UI state using Context API
+- Performance optimization using useMemo
+- Building structured, professional React applications
+
+---
+
+## 🌐 Deployment
+
+Deployed on Vercel using required naming format:
+
+23BAI70214-5-kasam-vivek-reddy.vercel.app
+
+---
 
 ## 📸 Screenshots
 
-### 🏠 Home Page
-![Home](screenshots/HomePage.png)
+Create a folder named `screenshots` and add:
 
-### 📊 Analytics Page
-![Analytics](screenshots/Analytics.png)
-
-### 📩 Contact Page
-![Contact](screenshots/ContactMe.png)
-
-### 👤 About Page
-![About](screenshots/AboutMe.png)
-
-### 🛠 Services Page
-![Services](screenshots/MyServices.png)
-
-## 🛠️ Tech Stack
-- React.js
-- React Router DOM
-- Context API (`useContext`)
-- useReducer
-- useMemo
-- React Bootstrap
-- CSS
-
-## 👤 Author
-- **Name:** Kasam Vivek Reddy
-- **UID:** 23BAI70214
-- **Course:** B.Tech Artificial Intelligence
+- AboutMe.png  
+- Analytics.png
+- ContactMe.png
+- HomePage.png
+- MyServices.png
+- Reports.png  
